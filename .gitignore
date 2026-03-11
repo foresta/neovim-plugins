@@ -1,0 +1,12 @@
+# Rust build artifacts
+target/
+
+# Compiled shared libraries
+*.so
+*.dylib
+
+# Claude Code (local settings only)
+.claude/settings.local.json
+
+# macOS
+.DS_Store
